@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campus Voice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+  // Tailwind config: two font roles so the page has its own personality
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          display: ['"Bricolage Grotesque"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          body: ['"DM Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+<style>
+  :root { color-scheme: light; }
+  body { background: #e8f5f2; color: #14221f; margin: 0; }
+  .gutter {
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+</style>
+</head>
+<body>
+<div class="min-h-screen font-body text-stone-900 bg-gradient-to-br from-teal-50 via-sky-50 to-amber-50">
+
+  <!-- ============ TASK 1: HEADER ============ -->
+  <header class="bg-gradient-to-r from-teal-700 via-teal-600 to-sky-600 shadow-md">
+    <div class="gutter">
+      <div class="mx-auto max-w-5xl flex flex-wrap items-center justify-between gap-4 py-4">
+        <div>
+          <h1 class="font-display text-2xl font-extrabold tracking-tight text-white">Campus Voice</h1>
+          <p class="text-sm text-teal-50">One campus. One voice.</p>
+        </div>
+        <button type="button"
+          class="rounded-lg bg-amber-400 px-4 py-2.5 text-sm font-bold text-stone-900 shadow-sm transition hover:bg-amber-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-teal-700">
+          + New Announcement
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="gutter">
+    <div class="mx-auto max-w-5xl py-10 sm:py-14">
+
+      <!-- ============ TASK 2: HERO ============ -->
+      <section>
+        <h2 class="font-display text-4xl font-bold tracking-tight text-stone-900 sm:text-5xl [text-wrap:balance]">
+          What's happening on campus?
+        </h2>
+        <p class="mt-3 max-w-xl text-lg text-stone-600">
+          Stay updated with the latest announcements.
+        </p>
+      </section>
+
+      <!-- ============ TASK 3: CATEGORY BUTTONS ============ -->
+      <nav class="mt-8 flex flex-wrap gap-2" aria-label="Announcement categories">
+        <button type="button" class="rounded-full bg-stone-900 px-5 py-2 text-sm font-semibold text-white">All</button>
+        <button type="button" class="rounded-full border border-sky-200 bg-sky-100 px-5 py-2 text-sm font-semibold text-sky-800 transition hover:bg-sky-200">Academic</button>
+        <button type="button" class="rounded-full border border-amber-200 bg-amber-100 px-5 py-2 text-sm font-semibold text-amber-800 transition hover:bg-amber-200">Events</button>
+        <button type="button" class="rounded-full border border-emerald-200 bg-emerald-100 px-5 py-2 text-sm font-semibold text-emerald-800 transition hover:bg-emerald-200">Placement</button>
+      </nav>
+
+      <!-- ============ TASK 4 + BONUS: ANNOUNCEMENT CARDS ============ -->
+      <section class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+
+        <!-- Card 1: Academic (sky) -->
+        <article class="flex flex-col rounded-2xl border border-sky-200 bg-sky-50 p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+          <span class="inline-flex w-fit items-center gap-1.5 rounded-full bg-sky-100 px-3 py-1 text-xs font-bold uppercase tracking-widest text-sky-800">
+            <span class="h-1.5 w-1.5 rounded-full bg-sky-600"></span>Academic
+          </span>
+          <h3 class="mt-4 font-display text-xl font-bold leading-snug text-stone-900">Internal Assessment Schedule</h3>
+          <p class="mt-2 flex-1 leading-relaxed text-stone-600">
+            Internal assessments begin next Monday. Check your department timetable.
+          </p>
+          <p class="mt-5 border-t border-sky-200 pt-4 text-sm font-medium text-sky-800">24 October 2026 • 10:30 AM</p>
+        </article>
+
+        <!-- Card 2: Event (amber) -->
+        <article class="flex flex-col rounded-2xl border border-amber-200 bg-amber-50 p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+          <span class="inline-flex w-fit items-center gap-1.5 rounded-full bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-widest text-amber-800">
+            <span class="h-1.5 w-1.5 rounded-full bg-amber-600"></span>Events
+          </span>
+          <h3 class="mt-4 font-display text-xl font-bold leading-snug text-stone-900">Annual Tech Fest Registrations Open</h3>
+          <p class="mt-2 flex-1 leading-relaxed text-stone-600">
+            Register your team for hackathons, robotics and quiz rounds at the main auditorium desk.
+          </p>
+          <p class="mt-5 border-t border-amber-200 pt-4 text-sm font-medium text-amber-800">23 October 2026 • 2:00 PM</p>
+        </article>
+
+        <!-- Card 3: Placement (emerald) -->
+        <article class="flex flex-col rounded-2xl border border-emerald-200 bg-emerald-50 p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+          <span class="inline-flex w-fit items-center gap-1.5 rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold uppercase tracking-widest text-emerald-800">
+            <span class="h-1.5 w-1.5 rounded-full bg-emerald-600"></span>Placement
+          </span>
+          <h3 class="mt-4 font-display text-xl font-bold leading-snug text-stone-900">TCS Campus Drive for Final Years</h3>
+          <p class="mt-2 flex-1 leading-relaxed text-stone-600">
+            Final-year students with 60% and above can apply. Carry your resume and ID card.
+          </p>
+          <p class="mt-5 border-t border-emerald-200 pt-4 text-sm font-medium text-emerald-800">22 October 2026 • 9:00 AM</p>
+        </article>
+
+      </section>
+    </div>
+  </main>
+</div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+Divya|9876543210|divya@gmail.com
+Rahul|9876543211|rahul@gmail.com
+Anil|9876543212|anil@gmail.com
+Priya|9876543213|priya@gmail.com
+Kiran|9876543214|kiran@gmail.com
+Sneha|9876543215|sneha@gmail.com
+Arjun|9876543216|arjun@gmail.com
+Meena|9876543217|meena@gmail.com
+Ravi|9876543218|ravi@gmail.com
+Pooja|9876543219|pooja@gmail.com
